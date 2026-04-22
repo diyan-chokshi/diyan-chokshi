@@ -6,7 +6,8 @@ i'm studying Computer Science at [UMD](umd.edu), specializing in Machine Learnin
 
 most of the time, i'm working on ideas that feel both technical and practical — stuff that can actually help people, simplify a messy process, or turn a cool concept into a real product.
 
-⚡ fun fact: i love hackathons, and have been lucky to participate and win 4 hackathons, building impactful projects in a caffeine-fueled time crunch.
+⚡ fun fact:  
+i love hackathons, and have been lucky to participate and win 4 hackathons, building impactful projects in a caffeine-fueled time crunch.
 
 ---
 
@@ -26,11 +27,11 @@ most of the time, i'm working on ideas that feel both technical and practical �
 
 ### 🛠️ featured projects
 
-- **MediCall** — a voice-based AI project to make healthcare access more seamless through multilingual voice interactions, smart triage, scheduling, and AI-driven workflows. presented it at **TAMU's AI + Business Competition** and received non-dilutive funding.
+- [**MediCall**](https://devpost.com/software/medicall-xhds85) — a voice-based AI project to make healthcare access more seamless through multilingual voice interactions, smart triage, scheduling, and AI-driven workflows. presented it at **TAMU's AI + Business Competition** and received non-dilutive funding.
 
-- **Roameo** — an AI travel assistant built to simplify the chaos of trip planning, to create a smoother and personalized travel experience. combines conversational interaction and live travel data, to streamline itinerary generation, budgeting, and real-time booking.
+- [**Roameo**](https://devpost.com/software/roameo-dtrzau) — an AI travel assistant built to simplify the chaos of trip planning, to create a personalized travel experience. combines conversational interaction and live travel data, to streamline itinerary generation, budgeting, and real-time booking.
 
-- **Suitix** — a smarter, decentralized ticketing platform built around secure, verifiable event access and a better user experience. uses blockchain-based infrastructure to tackle fraud, improve resale, and add a rewards layer for attendees.
+- [**SuiTix**](https://devpost.com/software/suitix) — a smarter, decentralized ticketing platform built around secure, verifiable event access and a better user experience. uses blockchain-based infrastructure to tackle fraud, improve resale, and add a rewards layer for attendees.
 
 ---
 
